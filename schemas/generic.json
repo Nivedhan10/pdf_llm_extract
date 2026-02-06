@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "source_pdf": null
+  },
+  "entity_type": "STRUCTURAL",
+  "count": {
+    "total_types": null,
+    "per_type": {}
+  },
+  "entities": {},
+  "global": {
+    "pcc_height": null,
+    "depth_below_plinth_beam": null
+  }
+}
